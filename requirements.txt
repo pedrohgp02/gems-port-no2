@@ -1,0 +1,34 @@
+# every package the pipeline and the simulation notebook import, pinned to the versions the results came from
+# it all ran on python 3.10, install with  python3.10 -m pip install -r requirements.txt
+# the notebook's plume video also needs ffmpeg, which isn't a python package (brew install ffmpeg on a Mac)
+
+# tables and maths
+numpy==2.2.6
+pandas==2.3.3
+pyarrow==25.0.1
+scipy==1.15.3
+scikit-learn==1.7.2
+
+# figures and maps
+matplotlib==3.10.8
+contextily==1.7.1
+
+# geography, the land mask, shapes and map projections
+global-land-mask==1.0.0
+shapely==2.1.2
+pyproj==3.7.1
+
+# reading the inputs, the AirKorea excel, the GEMS files and the ERA5 netcdf files
+python-calamine==0.8.3
+h5py==3.16.0
+xarray==2025.6.1
+netCDF4==1.7.4
+
+# downloading, the GEMS server over sftp, Open-Meteo and OpenStreetMap over http, and Copernicus
+paramiko==5.0.0
+requests==2.33.1
+cdsapi==0.7.7
+
+# the notebook
+ipykernel==7.2.0
+tqdm==4.67.3
